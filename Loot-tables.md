@@ -4,7 +4,7 @@
 
 # QoF's Loot tables
 
-In the QoF `(Quality of Feature)` addon, we include loot tables for certain mobs that are normally didn't drop or make some mob drop makesnese while still preserving the vanilla feel.
+In the QoF `(Quality of Feature)` addon, we include loot tables for certain mobs that normally do not drop items, or adjust drops to make more sense while still preserving the vanilla feel.
 
 | Mob Loot | Formula | Drop |
 | -------- | ------- | ---- |
